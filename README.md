@@ -32,6 +32,12 @@ HC-SR04 → ESP32-S3 → HTTP POST → Flask Server
                                     ├── Music Playback
                                     ├── Welcome Interface
                                     └── Telegram Notification
+
+![System Architecture](docs/system-architecture.png)
+
+## Wiring Diagram
+
+![Wiring Diagram](docs/wiring-diagram.png)
 ```
 
 ## Project Structure
