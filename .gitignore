@@ -1,0 +1,9 @@
+.pio/
+.vscode/
+.env
+secrets.h
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.mp3
