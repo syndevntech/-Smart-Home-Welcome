@@ -60,7 +60,7 @@ Smart-Home-Welcome/
 ## Hardware Prototype
 
 <p align="center">
-  <img src="docs/cicuit1.jpeg" width="350">
+  <img src="docs/circuit1.jpeg" width="350">
   <img src="docs/circuit2.jpeg" width="350">
 </p>
 
