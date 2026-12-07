@@ -57,16 +57,16 @@ Smart-Home-Welcome/
 - Automatic server startup
 - Improved endpoint security
 
-- ## Hardware Prototype
+## Hardware Prototype
 
 <p align="center">
-  <img src="docs/cicuit1.webp" width="350">
-  <img src="docs/circuit2.webp" width="350">
+  <img src="docs/cicuit1.jpeg" width="350">
+  <img src="docs/circuit2.jpeg" width="350">
 </p>
 
 ## Welcome Interface
 
-![Welcome Interface](docs/ss.webp)
+![Welcome Interface](docs/ss.png)
 
 ## Author
 
